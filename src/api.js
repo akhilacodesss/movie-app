@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API_KEY= "40e8e803";
-const API_URL= "http://www.omdbapi.com/"
+const API_URL= "https://www.omdbapi.com/"
 
 export const SearchMovie= async(searchTerm , type="") => {
     try{
