@@ -35,7 +35,7 @@ function MovieDetail() {
       </div>
 
       <div className="flex">
-        <img src={movie.Poster} className="mr-10" />
+        <img src={movie.Poster} alt={movie.Title || "Movie poster" } className="mr-10"/>
         <div>
           <h1 className="text-4xl">{movie.Title}</h1>
           <p className="mt-4">Year: {movie.Year}</p>

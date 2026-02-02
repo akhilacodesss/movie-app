@@ -10,7 +10,8 @@ function MovieList({ movies }) {
       {movies.map((movie) => (
         <Link to={`/movie/${movie.imdbID}`} key={movie.imdbID}>
           <div className="cursor-pointer hover:scale-105 transition">
-            <img src={movie.Poster} className="w-60 h-96" />
+            <img src={movie.Poster} alt={movie.Title || "Movie poster"} className="w-60 h-96"/>
+
             <h2>{movie.Title}</h2>
             <p>{movie.Year}</p>
           </div>
